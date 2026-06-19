@@ -1,0 +1,6 @@
+print("my name is mohan das karam chanth gandhi")
+print('hello')
+print("bye")
+print('hari')
+print("sayonara")
+print('how are you')
